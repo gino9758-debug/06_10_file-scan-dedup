@@ -18,10 +18,10 @@ description: 扫描目录文件并做查重，识别"新增了什么"并输出�
 
 ```bash
 # 首次：生成快照 + 报告（全部文件视为新增）
-python scripts/scan_dedup.py report "<盘符>:\\上传目录"
+python scripts/scan_dedup.py report "D:\上传目录"
 
 # 再次：识别新增 + 查重 + 更新报告（对比上次快照）
-python scripts/scan_dedup.py report "<盘符>:\\上传目录"
+python scripts/scan_dedup.py report "D:\上传目录"
 ```
 
 产出（默认存 `<目标目录>/.scan-snapshots/`）：

@@ -23,13 +23,13 @@
 
 ```bash
 # 只扫描不对比（生成快照）
-python scripts/scan_dedup.py scan "<盘符>:\\上传目录" -o <盘符>:\\快照\manifest_20261025.csv
+python scripts/scan_dedup.py scan "D:\上传目录" -o D:\快照\manifest_20261025.csv
 
 # 对比两份历史快照
-python scripts/scan_dedup.py diff <盘符>:\\快照\manifest_旧.csv <盘符>:\\快照\manifest_新.csv --output-prefix <盘符>:\\快照\diff
+python scripts/scan_dedup.py diff D:\快照\manifest_旧.csv D:\快照\manifest_新.csv --output-prefix D:\快照\diff
 
 # 对已有快照查重
-python scripts/scan_dedup.py dedup <盘符>:\\快照\manifest_新.csv -o <盘符>:\\快照\dup_groups.csv
+python scripts/scan_dedup.py dedup D:\快照\manifest_新.csv -o D:\快照\dup_groups.csv
 ```
 
 ## 四、性能建议
